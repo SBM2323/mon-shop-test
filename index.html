@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mon Shop Test</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- ===== EN-TÊTE ===== -->
+    <header>
+        <h1>🛍️ Mon Shop Test</h1>
+        <div class="panier" onclick="ouvrirPanier()">
+            🛒 <span id="compteur">0</span>
+        </div>
+    </header>
+
+    <!-- ===== BANNIÈRE ===== -->
+    <section class="banniere">
+        <h2>Bienvenue dans mon shop</h2>
+        <p>Teste ton premier CMS ici</p>
+    </section>
+
+    <!-- ===== PRODUITS ===== -->
+    <section id="produits">
+        <h2>Nos produits</h2>
+        <div class="grille" id="grille">
+            <!-- Les produits sont chargés par script.js -->
+        </div>
+    </section>
+
+    <!-- ===== PIED DE PAGE ===== -->
+    <footer>
+        <p>&copy; 2025 - Mon Shop Test</p>
+    </footer>
+
+    <!-- ===== MODALE PANIER ===== -->
+    <div id="modal" class="modal">
+        <div class="modal-contenu">
+            <span class="fermer" onclick="fermerPanier()">&times;</span>
+            <h2>🛒 Votre panier</h2>
+            <div id="liste-panier"></div>
+            <div id="total-panier">Total: 0.00 TND</div>
+            <button class="btn-valider" onclick="validerPanier()">📦 Valider</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
